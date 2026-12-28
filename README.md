@@ -45,7 +45,7 @@ Only `city_day.csv` was used because every question in the project is at the cit
 
 **Tools:** Python, Pandas, NumPy, Matplotlib, Seaborn, SciPy
 
-| ![City AQI](Air Quality in India/images/04_city_average_aqi.png) | ![City and month heatmap](Air Quality in India/images/08_city_month_heatmap.png) |
+| ![City AQI](./Air Quality in India/images/04_city_average_aqi.png) | ![City and month heatmap](./Air Quality in India/images/08_city_month_heatmap.png) |
 |---|---|
 
 [Open the project folder](./Air_Quality_India_EDA)
