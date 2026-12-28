@@ -15,8 +15,8 @@ Welcome! This repository contains the projects I completed during my **Data Anal
 
 | # | Project | Internship task | Dataset | Status |
 |---|---|---|---|---|
-| 1 | [Air Quality in India](./Air_Quality_India_EDA) | Exploratory Data Analysis | Air Quality Data in India (Kaggle) | Completed |
-| 2 | [Olist Delivery Analysis](./Olist_Data_Visualization) | Data Visualization | Brazilian E-Commerce by Olist (Kaggle) | Completed |
+| 1 | [Air Quality in India](https://github.com/Mannat-Arora7/CodeAlpha_Internship_Projects/tree/main/Air%20Quality%20in%20India) | Exploratory Data Analysis | Air Quality Data in India (Kaggle) | Completed |
+| 2 | [Olist Delivery Analysis](https://github.com/Mannat-Arora7/CodeAlpha_Internship_Projects/tree/main/Olist%20Delivery%20Analysis) | Data Visualization | Brazilian E-Commerce by Olist (Kaggle) | Completed |
 | 3 | Sentiment Analysis | Sentiment Analysis | To be added | Coming soon |
 
 ---
