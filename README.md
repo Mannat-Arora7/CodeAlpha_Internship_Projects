@@ -48,7 +48,7 @@ Only `city_day.csv` was used because every question in the project is at the cit
 | ![City AQI](https://github.com/Mannat-Arora7/CodeAlpha_Internship_Projects/blob/main/Air%20Quality%20in%20India/images/04_city_average_aqi.png) | ![City and month heatmap](https://github.com/Mannat-Arora7/CodeAlpha_Internship_Projects/blob/main/Air%20Quality%20in%20India/images/08_city_month_heatmap.png) |
 |---|---|
 
-[Open the project folder](./Air_Quality_India_EDA)
+[Open the project folder](https://github.com/Mannat-Arora7/CodeAlpha_Internship_Projects/tree/main/Air%20Quality%20in%20India)
 
 ---
 
@@ -77,39 +77,13 @@ Only `city_day.csv` was used because every question in the project is at the cit
 | ![On time vs late](https://github.com/Mannat-Arora7/CodeAlpha_Internship_Projects/blob/main/Olist%20Delivery%20Analysis/images/01_orders_per_month_all.png) | ![Late rate by state](https://github.com/Mannat-Arora7/CodeAlpha_Internship_Projects/blob/main/Olist%20Delivery%20Analysis/images/06_late_rate_by_state.png) |
 |---|---|
 
-[Open the project folder](./Olist_Data_Visualization)
+[Open the project folder](https://github.com/Mannat-Arora7/CodeAlpha_Internship_Projects/tree/main/Olist%20Delivery%20Analysis)
 
 ---
 
 ## Project 3: Sentiment Analysis
 
 Coming soon. This project will analyse customer reviews to classify them as positive, negative or neutral.
-
----
-
-## Repository structure
-
-```
-CodeAlpha_Internship_Projects/
-│
-├── README.md
-│
-├── Air_Quality_India_EDA/
-│   ├── Air_Quality_in_India_Python_Project.ipynb
-│   ├── city_day.csv
-│   ├── cleaning_log.csv
-│   ├── images/
-│   └── README.md
-│
-├── Olist_Data_Visualization/
-│   ├── Olist_Delivery_Analysis.ipynb
-│   ├── olist_clean_orders.csv
-│   ├── cleaning_log.csv
-│   ├── images/
-│   └── README.md
-│
-└── Sentiment_Analysis/        (coming soon)
-```
 
 ---
 
@@ -147,7 +121,7 @@ CodeAlpha_Internship_Projects/
 Data Analytics Intern at CodeAlpha
 
 - GitHub: [Mannat-Arora7](https://github.com/Mannat-Arora7)
-- LinkedIn: [add your LinkedIn profile link]
+- LinkedIn: [https://www.linkedin.com/in/mannatpreet-kaur75/]
 
 ---
 
