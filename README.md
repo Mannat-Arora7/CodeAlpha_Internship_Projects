@@ -74,7 +74,7 @@ Only `city_day.csv` was used because every question in the project is at the cit
 
 **Tools:** Python, Pandas, NumPy, Matplotlib, Seaborn
 
-| ![On time vs late](https://github.com/Mannat-Arora7/CodeAlpha_Internship_Projects/blob/main/Olist%20Delivery%20Analysis/images/02_orders_and_late_rate.png) | ![Late rate by state](./Olist_Data_Visualization/images/06_late_rate_by_state.png) |
+| ![On time vs late](https://github.com/Mannat-Arora7/CodeAlpha_Internship_Projects/blob/main/Olist%20Delivery%20Analysis/images/02_orders_and_late_rate.png) | ![Late rate by state](https://github.com/Mannat-Arora7/CodeAlpha_Internship_Projects/blob/main/Olist%20Delivery%20Analysis/images/06_late_rate_by_state.png) |
 |---|---|
 
 [Open the project folder](./Olist_Data_Visualization)
