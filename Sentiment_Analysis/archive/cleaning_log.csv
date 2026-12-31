@@ -1,0 +1,7 @@
+Issue,What I did,Rows affected
+Missing review text or score,Removed,0
+Star rating outside 1-5,Removed,0
+"Duplicate reviews (same user, time and text)",Kept only one copy,174521
+Reviews containing html tags or links,Removed tags and links,103203
+Empty text after cleaning,Removed,0
+Dataset too big to score quickly,"Random sample of 50,000 reviews (random_state=42)",343933
